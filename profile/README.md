@@ -1,0 +1,37 @@
+# Rare Works
+
+We make free browser games, open source tools, and websites for small businesses.
+
+## Games
+
+Both are free and run in your browser. Click a picture to open the game.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://heromarch.com"><img src="img/heromarch.png" alt="HeroMarch: rows of pixel-art soldiers on a battlefield" width="100%"></a>
+      <h3><a href="https://heromarch.com">HeroMarch</a></h3>
+      Command a historical army on the ground where it fought. Up to 1,500 men a side, against the AI or a friend online.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://moundkeeper.com"><img src="img/moundkeeper.png" alt="MoundKeeper: a backyard seen from above, with ant mounds in the grass" width="100%"></a>
+      <h3><a href="https://moundkeeper.com">MoundKeeper</a></h3>
+      Raise an ant colony from a single queen. Dig the nest, forage the backyard and outlast what hunts you.
+    </td>
+  </tr>
+</table>
+
+Both games are in early alpha, and both are built with AI.
+
+## Open source
+
+- [game-assets](https://github.com/Rare-Works/game-assets): lets AI agents find, preview and place free CC0 game art that fits your game, and keeps a record of every license
+
+## For businesses
+
+- [rare-works.com](https://rare-works.com): websites and marketing for small businesses
+- [Skeulur](https://skeulur.com): staff scheduling and chat for restaurants
+
+## Say hello
+
+[Discord](https://discord.gg/zXRcxpPqpP) for patch notes, bug reports and online matches · [itch.io](https://sumchi.itch.io) · [Facebook](https://www.facebook.com/RareWorksStudio) · [Google](https://share.google/uJ7nxKIAXmOiUWXSD) · [alan@rare-works.com](mailto:alan@rare-works.com)
