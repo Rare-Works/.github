@@ -25,7 +25,7 @@ Both games are in early alpha, and both are built with AI.
 
 ## Open source
 
-- [game-assets](https://github.com/Rare-Works/game-assets): lets AI agents find, preview and place free game art that fits your game (CC0, and credit-only CC-BY with the credits written for you), and keeps a record of every license
+- [game-assets](https://github.com/Rare-Works/game-assets): lets AI agents find, preview and place free game art that fits your game (CC0, and credit-only CC-BY with the credits written for you). With a free add-on it also places the art right in your open Unity, Godot, Unreal or Blender scene, and it keeps a record of every license
 
 ## For businesses
 
